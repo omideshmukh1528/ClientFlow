@@ -1,0 +1,84 @@
+.cf {min-height:100vh;display:grid;grid-template-columns:226px minmax(0,1fr);background:#f4f7fc;color:#122039;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+.cf aside {background:#09152c;color:white;display:flex;flex-direction:column;padding:32px 18px;gap:38px}
+.cf-brand,.cf-account,.cf nav button,.cf-actions,.cf-btn,.cf-tools,.cf footer {display:flex;align-items:center;gap:10px}
+.cf-brand {font-size:23px;font-weight:750;letter-spacing:-1px;padding-left:8px}
+.cf-brand svg,.cf-account span {background:#2563eb;color:white;border-radius:10px;padding:6px}
+.cf nav button {width:100%;padding:12px 14px;margin-bottom:6px;font-weight:500;color:#bdcbe1;border-radius:10px}
+.cf nav button:hover {background:#182d50}
+.cf nav button[aria-current] {background:#2563eb;color:white}
+.cf-account {margin-top:auto;padding:18px 6px 0;border-top:1px solid #253550;font-size:14px}
+.cf-account strong {white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.cf-account button {margin-left:auto;padding:6px}
+.cf main {width:100%;min-width:0;max-width:1440px;margin:0 auto;padding:clamp(20px,3.7vw,60px)}
+.cf header,.cf h2 {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cf header {margin-bottom:28px}
+.cf h1 {font-size:32px;font-weight:750;letter-spacing:-1px}
+.cf h2 {font-size:18px;font-weight:650;letter-spacing:-.4px;margin-bottom:18px}
+.cf small,.cf p,.cf th {font-size:14px;font-weight:400;color:#546681;overflow-wrap:anywhere}
+.cf-btn {background:white;border:1px solid #d5deeb;border-radius:9px;font-weight:600;font-size:14px;padding:0 13px;min-height:42px;justify-content:center}
+.cf .primary {background:#205be1;border-color:#205be1;color:white}
+.cf .remove {background:#b91c1c;color:white}
+.cf button:hover {filter:brightness(.94)}
+.cf button:disabled {opacity:.65}
+.cf :focus-visible {outline:3px solid #60a5fa;outline-offset:2px}
+.cf-metrics,.cf-charts,.cf-fields {display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cf-metrics,.cf-charts {margin-bottom:20px}
+.cf-metrics {grid-template-columns:repeat(4,minmax(0,1fr))}
+.cf-card,.cf dialog {background:white;border:1px solid #e1e8f2;border-radius:16px;padding:22px;box-shadow:0 3px 7px #11244d04;min-width:0}
+.cf-metrics button {text-align:left;color:#51627b;font-weight:500;font-size:14px}
+.cf-metrics svg {display:inline;margin-right:8px;color:#2563eb;vertical-align:middle}
+.cf-metrics strong {display:block;color:#0d1d36;font-size:clamp(22px,2vw,32px);letter-spacing:-.9px;margin-top:10px;overflow-wrap:anywhere}
+.cf-finance {display:flex;gap:24px;align-items:center;justify-content:space-evenly;flex-wrap:wrap;padding-top:8px}
+.cf-finance strong {font-size:20px;overflow-wrap:anywhere}
+.cf-finance p::before {content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#2563eb;margin-right:7px}
+.cf-finance p:nth-of-type(2) {margin-top:12px}
+.cf-finance p:nth-of-type(2)::before {background:#c2d5fb}
+.cf-ring {background:conic-gradient(#2563eb var(--paid),#c2d5fb 0);width:144px;height:144px;border-radius:50%;padding:15px}
+.cf-ring b {display:grid;place-items:center;background:white;height:100%;border-radius:50%;font-size:24px}
+.cf-bar {display:grid;grid-template-columns:84px 1fr 35px;font-size:14px;align-items:center;gap:8px;margin:12px 0}
+.cf-bar b {text-align:right}
+.cf progress {width:100%;height:9px;appearance:none;border:0;border-radius:12px;overflow:hidden;background:#edf2fa}
+.cf progress::-webkit-progress-bar {background:#edf2fa}
+.cf progress::-webkit-progress-value {background:#2563eb;border-radius:12px}
+.cf progress::-moz-progress-bar {background:#2563eb}
+.cf-scroll {overflow:auto}
+.cf table {width:100%;text-align:left;font-size:14px;white-space:nowrap}
+.cf td,.cf th {padding:14px 10px;border-bottom:1px solid #e7edf5}
+.cf th {background:#f6f9fd;font-weight:600}
+.cf td p {font-size:13px}
+.cf-link {color:#1d55ce;font-size:14px;font-weight:600;padding:5px 7px}
+.cf-link:hover {text-decoration:underline}
+.cf .danger {color:#b91c1c}
+.cf-tools {flex-wrap:wrap;margin-bottom:20px}
+.cf label {display:grid;gap:6px;font-size:14px;font-weight:600;min-width:0}
+.cf input,.cf select {width:100%;min-width:0;border:1px solid #cdd7e5;border-radius:8px;padding:10px;color:#132343;background:white;font-weight:400}
+.cf-tools input {max-width:300px}
+.cf-tools select {max-width:190px}
+.cf dialog {margin:auto;width:min(600px,94vw);max-height:90dvh;color:inherit}
+.cf dialog::backdrop {background:#06152c88}
+.cf footer {justify-content:flex-end;margin-top:22px}
+.cf [role=alert] {margin-top:12px}
+@media(max-width:1120px) {
+  .cf-metrics {grid-template-columns:1fr 1fr}
+  .cf-charts {grid-template-columns:100%}
+}
+@media(max-width:850px) {
+  .cf {display:block}
+  .cf aside {display:grid;grid-template-columns:1fr auto;gap:14px;padding:16px}
+  .cf nav {grid-column:1/-1;grid-row:2;display:flex;overflow-x:auto}
+  .cf nav button {justify-content:center;font-size:13px;padding:9px 10px;margin:0}
+  .cf-account {margin:0;padding:0;border:0}
+  .cf-account strong {display:none}
+  .cf-brand {padding:0;font-size:20px}
+}
+@media(max-width:570px) {
+  .cf nav button {flex-direction:column;gap:4px;font-size:12px;padding:8px 5px}
+  .cf main {padding:18px 12px}
+  .cf .cf-card {padding:15px}
+  .cf-metrics {gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cf h1 {font-size:26px}
+  .cf-fields {grid-template-columns:1fr;gap:10px}
+  .cf-ring {width:110px;height:110px;padding:11px}
+  .cf-finance {gap:12px}
+  .cf-metrics svg {display:none}
+}
